@@ -1,8 +1,8 @@
 # ENEL 525 Final Project — Battery State of Health Estimation
 
-**Authors:** Muskan Fatima and Stuti Garg  
+**Authors:** Muskan and Stuti  
 **Course:** ENEL 525, University of Calgary  
-**Main notebook:** `ENEL525_Battery_SOH(4).ipynb`
+**Main notebook:** `ENEL525_Battery_SOH.ipynb`
 
 ## Project overview
 
